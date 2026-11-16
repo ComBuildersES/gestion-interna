@@ -12,6 +12,7 @@ assignees: ''
 * [ ] Seguir y añadir a la [Lista de X](https://x.com/i/lists/1861687729429303706) (si aplica)
 * [ ] Compartir la [carpeta pública de Drive](https://drive.google.com/drive/folders/1Vz18KJ_o86fOlNAgbN6FLV-JCRp7RsNY) y a la [restringida](https://drive.google.com/drive/folders/1EHA-vawXJonyrOhyoz1EzvYsFE_RzfUq)
 * [ ] Añadir a [la PPT con el listado de personas de la comunidad](https://docs.google.com/presentation/d/1ResYtqrRDQIEJwsloYyW5NH1FRQJIwSqAJeuplY3bno/edit)
+ * Ey XXXX! Aquí tienes la carpeta privada de Community Builders, aquí está la PPT donde puedes ver quiénes son todas las personas que hay en la comunidad: https://docs.google.com/presentation/d/1ResYtqrRDQIEJwsloYyW5NH1FRQJIwSqAJeuplY3bno/edit?slide=id.g2f0ccb4d3cb_1_0#slide=id.g2f0ccb4d3cb_1_0
 * [ ] Enviar la [invitación a la organización de GitHub](https://github.com/orgs/ComBuildersES/people)
   * [ ] Añadir al [equipo de provincia](https://github.com/orgs/ComBuildersES/teams) correspondiente y a "Builders"
   * [ ] Añadir [equipo de Conferencia](https://github.com/orgs/ComBuildersES/teams) (si aplica)
